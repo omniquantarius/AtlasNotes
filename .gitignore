@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build
+build/
+dist/
+.svelte-kit/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor
+.vscode/
+.DS_Store
+
+# Env
+.env
+.env.*
+
+# Rust build artifacts
+src-tauri/target/
+target/

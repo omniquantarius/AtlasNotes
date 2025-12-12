@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tauri-apps/tauri/1.x/tooling/cli/schema.json",
+  "package": {
+    "productName": "AtlasNotes",
+    "version": "0.1.0"
+  },
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath": "http://localhost:5173",
+    "distDir": "../dist"
+  },
+  "tauri": {
+    "bundle": {
+      "identifier": "com.example.atlasnotes",
+      "icon": ["icons/icon.png"],
+      "targets": ["msi"],
+      "publisher": "AtlasNotes",
+      "shortDescription": "Local markdown knowledge & graph mind map",
+      "category": "Productivity"
+    },
+    "windows": [
+      {
+        "title": "AtlasNotes",
+        "width": 1280,
+        "height": 800,
+        "resizable": true
+      }
+    ],
+    "allowlist": {
+      "dialog": { "open": true },
+      "fs": { "all": true, "scope": ["**/*"] }
+    }
+  }
+}
